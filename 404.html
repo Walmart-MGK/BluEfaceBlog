@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - 页面未找到</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="404">
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#d97706"/><text x="16" y="22" text-anchor="middle" fill="#fff" font-size="16" font-weight="bold" font-family="sans-serif">B</text></svg>
+        BluEfaceBlog
+      </a>
+      <div class="nav-actions">
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">首页</a></li>
+          <li><a href="blog.html" data-page="blog">博客</a></li>
+          <li><a href="projects.html" data-page="projects">项目</a></li>
+          <li><a href="about.html" data-page="about">关于我</a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="切换主题">🌙</button>
+        <button class="menu-toggle" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="error-page">
+      <h1>404</h1>
+      <p>抱歉，你访问的页面不存在</p>
+      <a href="index.html" class="btn btn-primary">返回首页</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="footer-year"></span> 约麦尔江. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

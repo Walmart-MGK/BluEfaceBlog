@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="关于我 - 个人介绍与留言板">
+  <title>关于我 - BluEfaceBlog</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#d97706"/><text x="16" y="22" text-anchor="middle" fill="#fff" font-size="16" font-weight="bold" font-family="sans-serif">B</text></svg>
+        BluEfaceBlog
+      </a>
+      <div class="nav-actions">
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">首页</a></li>
+          <li><a href="blog.html" data-page="blog">博客</a></li>
+          <li><a href="projects.html" data-page="projects">项目</a></li>
+          <li><a href="about.html" data-page="about">关于我</a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="切换主题">🌙</button>
+        <button class="menu-toggle" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="page-header">
+      <div class="container">
+        <h1>关于我</h1>
+        <p>了解更多关于我的信息，欢迎留言交流</p>
+      </div>
+    </div>
+
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-card">
+            <h2>👋 个人介绍</h2>
+            <p id="about-bio">加载中...</p>
+            <p>目前主要关注 Web 前端技术，包括 HTML5 语义化、CSS 布局与动画、JavaScript DOM 操作与交互设计等方向。</p>
+            <p>希望通过这个博客记录学习过程，也与志同道合的朋友交流技术心得。</p>
+          </div>
+
+          <div class="about-card">
+            <h2>📬 联系方式</h2>
+            <p>欢迎通过以下方式与我取得联系：</p>
+            <div class="contact-links" id="contact-links">
+              <a href="mailto:1816229593@qq.com" class="contact-link">📧 Email</a>
+              <a href="https://github.com/Walmart-MGK" target="_blank" rel="noopener" class="contact-link">🐙 GitHub</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-card" style="margin-top:32px;">
+          <h2>💬 留言板</h2>
+          <p style="color:var(--color-text-muted);margin-bottom:20px;">欢迎留言！你的留言会保存在浏览器本地，刷新后仍然可见。</p>
+
+          <form id="guestbook-form" class="guestbook-form">
+            <div class="form-group">
+              <label for="gb-nickname">昵称</label>
+              <input type="text" id="gb-nickname" placeholder="请输入你的昵称" maxlength="20">
+              <span class="form-error" id="nickname-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="gb-content">留言内容</label>
+              <textarea id="gb-content" rows="4" placeholder="写下你想说的话..." maxlength="500"></textarea>
+              <span class="form-error" id="content-error"></span>
+            </div>
+            <button type="submit" class="btn btn-primary">提交留言</button>
+          </form>
+
+          <div id="guestbook-list" class="guestbook-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="footer-year"></span> <span id="footer-author">约麦尔江</span>. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Walmart-MGK" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:1816229593@qq.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("about-bio").textContent = SITE_CONFIG.bio;
+    document.getElementById("contact-links").innerHTML = `
+      <a href="mailto:${SITE_CONFIG.email}" class="contact-link">📧 ${SITE_CONFIG.email}</a>
+      <a href="${SITE_CONFIG.github}" target="_blank" rel="noopener" class="contact-link">🐱 GitHub</a>`;
+  </script>
+  <script src="js/guestbook.js"></script>
+</body>
+</html>

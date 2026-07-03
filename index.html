@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="个人技术博客 - 记录 Web 前端学习与实践">
+  <title>BluEfaceBlog - 个人技术博客</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">
+        <svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#d97706"/><text x="16" y="22" text-anchor="middle" fill="#fff" font-size="16" font-weight="bold" font-family="sans-serif">B</text></svg>
+        BluEfaceBlog
+      </a>
+      <div class="nav-actions">
+        <ul class="nav-links">
+          <li><a href="index.html" data-page="home">首页</a></li>
+          <li><a href="blog.html" data-page="blog">博客</a></li>
+          <li><a href="projects.html" data-page="projects">项目</a></li>
+          <li><a href="about.html" data-page="about">关于我</a></li>
+        </ul>
+        <button class="theme-toggle" aria-label="切换主题">🌙</button>
+        <button class="menu-toggle" aria-label="打开菜单">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <img class="hero-avatar" id="hero-avatar" src="assets/images/avatar.jpg" alt="头像">
+        <h1 class="hero-name" id="hero-name">约麦尔江</h1>
+        <p class="hero-tagline" id="hero-tagline">深圳大学 · 计算机科学与技术 · 热爱 Web 前端开发</p>
+        <div class="typewriter" id="typewriter"></div>
+        <div class="hero-actions">
+          <a href="blog.html" class="btn btn-primary">阅读博客</a>
+          <a href="about.html" class="btn btn-outline">了解更多</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">最新文章</h2>
+        <p class="section-subtitle">最近发布的技术笔记与学习心得</p>
+        <div id="latest-posts" class="card-grid"></div>
+        <div style="text-align:center;margin-top:32px;">
+          <a href="blog.html" class="btn btn-outline">查看全部文章 →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="footer-year"></span> <span id="footer-author">约麦尔江</span>. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Walmart-MGK" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:1816229593@qq.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    document.getElementById("hero-name").textContent = SITE_CONFIG.author;
+    document.getElementById("hero-tagline").textContent = SITE_CONFIG.tagline;
+    document.getElementById("hero-avatar").src = SITE_CONFIG.avatar;
+    document.getElementById("hero-avatar").alt = SITE_CONFIG.author + " 的头像";
+  </script>
+  <script src="js/home.js"></script>
+</body>
+</html>
